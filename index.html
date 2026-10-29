@@ -1,103 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pqb0Web</title>
-    <link rel="stylesheet" href="style.css">
-    <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080f1b">
+<title>pqb0 — Between theory and the tangible</title>
+<meta name="description" content="An experimental space for mathematics, research, and engineering projects.">
+<link rel="stylesheet" href="assets/style.css"></head>
 <body>
-    <div class="title-box">
-        <h1 class="title">Pqb0</h1>
-    </div>
+<header class="topbar"><div class="container inner"><a class="logo" href="#top">pqb0<b>.</b></a><nav class="nav" aria-label="Main navigation"><a href="papers.html">Research</a><a href="MJournal/project1.html">Mathematics</a><a href="proj.html">Projects</a><a href="#about">About</a></nav></div></header>
+<main id="top"><div class="container"><section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><div class="tag">MATHEMATICS · RESEARCH · ENGINEERING</div><h1 id="hero-title">Between <em>theory</em> and the <em>tangible.</em></h1><p class="intro">I’m Pablo Santos Guerrero, a mathematics undergraduate exploring research, rigorous ideas, and computational projects—from what can be proved to what can be built.</p><div class="cta"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="btn" href="#about">About this space <span aria-hidden="true">→</span></a></div></div><div class="attractor-area"><div class="canvas-shell"><canvas id="chaos" aria-label="Interactive 3D dynamical systems attractor. Drag to rotate, scroll to zoom, or use buttons below to switch systems." tabindex="0"></canvas></div><div class="hint">DRAG TO ROTATE / SCROLL TO ZOOM</div><div class="attractor-label"><strong id="figure-name">LORENZ ATTRACTOR</strong><span id="equation">σ = 10 · ρ = 28 · β = 8/3</span></div><div class="controls" aria-label="Attractor controls"><div class="choices" role="group" aria-label="Choose attractor"><button class="choice active" data-system="lorenz" aria-pressed="true">Lorenz</button><button class="choice" data-system="aizawa" aria-pressed="false">Aizawa</button><button class="choice" data-system="thomas" aria-pressed="false">Thomas</button></div><div class="choices"><button id="compare" class="control" aria-pressed="false" title="Simulate two nearby initial states">Compare paths</button><button id="pause" class="control" aria-pressed="false">Pause</button><button id="reset" class="control" title="Reset camera view">Reset view ↺</button></div></div></div></section></div>
+<div class="separator"></div><section id="about" class="container section"><div class="tag">ABOUT / PABLO SANTOS GUERRERO</div><div class="about-grid" style="margin-top:28px"><div><div class="about-statement">Mathematics in depth.<br><span class="serif">Ideas in motion.</span></div><div class="about-facts"><span>BSc MATHEMATICS</span><span>CONSTRUCTOR UNIVERSITY</span><span>BREMEN, GERMANY</span></div></div><div class="about-text"><p>I’m Pablo Santos Guerrero, an undergraduate mathematics student at Constructor University in Bremen. My interests span pure mathematics, mathematical research, numerical computation, and building software to explore mathematical ideas.</p><p>In 2026, I presented work on meromorphic functions, zeros, poles, and divisors at Undergraduate Seminar V, and was accepted into the collaborative Polymath Jr. mathematics research program. My projects include a Socle Filtration Calculator related to Littlewood–Richardson coefficients.</p><p>This site brings together research writing, a growing mathematical journal, and computational projects—different ways of investigating the same underlying questions.</p><div class="about-highlights"><span>Complex analysis &amp; algebra</span><span>Mathematical research</span><span>Scientific computing</span></div><div class="social-links"><a href="https://www.linkedin.com/in/pablo-santos-guerrero-296a04311/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/pqb0" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div></section>
+<div class="separator"></div><section id="work" class="section container"><div class="section-head"><div><div class="tag">01 / THE THREE DISCIPLINES</div><h2>Selected explorations<span>.</span></h2></div><div class="section-counter">01 — 03</div></div><div class="work-grid"><a id="research" class="work-card" href="papers.html"><div class="card-top"><span>RESEARCH</span><span>↗</span></div><div class="card-art">cos(θ) ∈ Q̅</div><h3>Research & papers</h3><p>Investigations, formal writing, and mathematical questions explored in depth.</p></a><a id="mathematics" class="work-card" href="MJournal/project1.html"><div class="card-top"><span>MATHEMATICS</span><span>↗</span></div><div class="card-art">∫ f(x) dx</div><h3>Mathematical journal</h3><p>Proofs, notes, and expositions across mathematical disciplines.</p></a><a id="projects" class="work-card" href="proj.html"><div class="card-top"><span>PROJECTS</span><span>↗</span></div><div class="card-art">∇²φ = 0</div><h3>Project laboratory</h3><p>Computational methods, software, simulations, and hands-on engineering.</p></a></div><p class="note">Browse the three collections for papers, mathematical writing, and projects.</p></section>
 
-    <div class="section-box">
-        <div class="card">
-            <div class="box-content">
-                <h2>About Me</h2>
-                <p class="extra-text">
-                    I am a recent IB graduate with a strong foundation in Abstract Algebra, Real Analysis, and mathematical logic. 
-                    Currently, I am advancing my knowledge in mathematics while honing my programming skills in Python and C++. 
-                    I am committed to continuous learning and applying my skills practically. 
-                   
-                    <br>
-                    <div class="socials">
-                        <a href="https://www.youtube.com/@pqb0" target="_blank" aria-label="YouTube">
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>YouTube</title>
-                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                        </a>
-                    
-                        <a class=""href="https://www.linkedin.com/in/pablo-santos-guerrero-296a04311/" target="_blank" aria-label="LinkedIn">
-                            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 30 30">
-                                <path d="M24,4H6C4.895,4,4,4.895,4,6v18c0,1.105,0.895,2,2,2h18c1.105,0,2-0.895,2-2V6C26,4.895,25.105,4,24,4z M10.954,22h-2.95 v-9.492h2.95V22z M9.449,11.151c-0.951,0-1.72-0.771-1.72-1.72c0-0.949,0.77-1.719,1.72-1.719c0.948,0,1.719,0.771,1.719,1.719 C11.168,10.38,10.397,11.151,9.449,11.151z M22.004,22h-2.948v-4.616c0-1.101-0.02-2.517-1.533-2.517 c-1.535,0-1.771,1.199-1.771,2.437V22h-2.948v-9.492h2.83v1.297h0.04c0.394-0.746,1.356-1.533,2.791-1.533 c2.987,0,3.539,1.966,3.539,4.522V22z"></path>
-                            </svg>
-                        </a>
-                    
-                        <a href="https://github.com/pqb0" target="_blank" aria-label="GitHub">
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>GitHub</title>
-                            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                        </a>
-                    </div>
-                    
-                    
-                </p>
-            </div>
-        </div>
-
-        <div class="card">
-            <div class="box-content">
-                <h2 > <a> Project Lab</a></h2>
-                    <p class="extra-text">
-                        The Project Lab is a dedicated space showcasing a diverse collection of projects, ranging
-                        from Python and C++ simulations of physical phenomena to innovative research papers and
-                        interdisciplinary explorations. It highlights technical expertise, problem-solving skills,
-                        and a commitment to advancing knowledge through practical applications. 
-                        <br><br>
-                        <a href="proj.html" class="gold" target="_self"> Projects</a>
-                    </p>
-                    
-            </div>
-        </div>
-
-        <div class="card">
-            <div class="box-content">
-                <h2>Papers</h2>
-                <p class="extra-text">
-                    A curated collection of academic papers, preprints, and technical notes.
-                    These works focus on mathematics, mathematical physics, and theoretical
-                    explorations developed independently and through ongoing study.
-                    <br><br>
-                    <a href="papers.html" class="gold" target="_self">
-                        View Papers
-                    </a>
-                </p>
-            </div>
-        </div>
-
-        <div class="card">
-            <div class="box-content">
-                <h2>Mathematics</h2>
-                <p class="extra-text">
-                    The Math Journal is a structured repository of mathematical insights, definitions, proofs,
-                    and examples designed to document and explore key concepts in advanced mathematics. It 
-                    serves as a dynamic resource for both learning and reference, emphasizing clarity, precision,
-                    and the logical progression of ideas.
-                    <br>
-                    I will also include Physics at some point.
-                    <br> <br> <br> <br>
-                    <a href="MJournal/project1.html" class="h2, gold" target="_self">Mathematical Journal</a>
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
-    <footer>
-        <p>&copy; 2026 Pqb0. All rights reserved.</p>
-    </footer>
-
-</body>
-</html>
+</main>
+<div class="separator"></div><footer class="container footer"><span>© 2026 PQB0 · EXPERIMENTAL PORTFOLIO</span><span><a href="https://github.com/pqb0" target="_blank" rel="noopener noreferrer">GITHUB ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/pablo-santos-guerrero-296a04311/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a> &nbsp; / &nbsp; <a href="https://www.youtube.com/@pqb0" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a> &nbsp; / &nbsp; <span class="mode-indicator">DYNAMICAL SYSTEMS / LIVE</span></span></footer>
+<script src="assets/attractor.js"></script></body></html>

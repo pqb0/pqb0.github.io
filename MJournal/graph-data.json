@@ -1,0 +1,1509 @@
+{
+  "nodes": [
+    {
+      "id": "topic-setTheory",
+      "label": "Set Theory",
+      "kind": "topic",
+      "category": "Set Theory",
+      "description": "Article: Set theory — pqb0",
+      "url": "Analysis/setTheory.html",
+      "provenance": "Original"
+    },
+    {
+      "id": "topic-sequences",
+      "label": "Real Analysis",
+      "kind": "topic",
+      "category": "Real Analysis",
+      "description": "Article: Real analysis — sequences — pqb0",
+      "url": "Analysis/sequences.html",
+      "provenance": "Original"
+    },
+    {
+      "id": "topic-metric-spaces",
+      "label": "Metric Spaces",
+      "kind": "topic",
+      "category": "Metric Spaces",
+      "description": "Article: Metric spaces — pqb0",
+      "url": "Analysis/metric-spaces.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topic-group-theory",
+      "label": "Algebra",
+      "kind": "topic",
+      "category": "Algebra",
+      "description": "Article: Groups and homomorphisms — pqb0",
+      "url": "Analysis/group-theory.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topic-linear-algebra",
+      "label": "Linear Algebra",
+      "kind": "topic",
+      "category": "Linear Algebra",
+      "description": "Article: Eigenvalues and eigenvectors — pqb0",
+      "url": "Analysis/linear-algebra.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topic-topology",
+      "label": "Topology",
+      "kind": "topic",
+      "category": "Topology",
+      "description": "Article: Open, closed, and compact sets — pqb0",
+      "url": "Analysis/topology.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topic-measure-theory",
+      "label": "Measure Theory",
+      "kind": "topic",
+      "category": "Measure Theory",
+      "description": "Article: Measure and Lebesgue integration — pqb0",
+      "url": "Analysis/measure-theory.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topic-fourier-analysis",
+      "label": "Fourier Analysis",
+      "kind": "topic",
+      "category": "Fourier Analysis",
+      "description": "Article: Fourier analysis — pqb0",
+      "url": "Analysis/fourier-analysis.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topic-complex-analysis",
+      "label": "Complex Analysis",
+      "kind": "topic",
+      "category": "Complex Analysis",
+      "description": "Article: Cauchy integral formula — pqb0",
+      "url": "Analysis/complex-analysis.html",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "setTheory-section-1",
+      "label": "Sets",
+      "kind": "section",
+      "category": "Set Theory",
+      "description": "Sets",
+      "url": "Analysis/setTheory.html#setTheory-section-1",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-1",
+      "label": "Definition (Kuratowski, 1921): An ordered pair is the set \\[ (x,y)=\\",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Kuratowski, 1921): An ordered pair is the set \\[ (x,y)=\\{\\,x,\\{x,y\\}\\,\\}. \\] It follows that \\((x,y)\\neq (y,x)\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-1",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-2",
+      "label": "Proposition: \\(((x,y)=(a,b))\\iff (x=a\\text{ and }y=b)\\).",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Proposition: \\(((x,y)=(a,b))\\iff (x=a\\text{ and }y=b)\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-2",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-3",
+      "label": "Proof:",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Proof:",
+      "url": "Analysis/setTheory.html#setTheory-proof-3",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-4",
+      "label": "Definition — Let  be sets. The Cartesian product of  and \\(Y\\",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: Let \\(X,Y\\) be sets. The Cartesian product of \\(X\\) and \\(Y\\) is \\[ X\\times Y=\\{\\, (x,y)\\mid x\\in X\\text{ and }y\\in Y\\,\\}. \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-4",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-5",
+      "label": "Definition — A relation  on a set  is a subset \\(R\\subseteq X\\t",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: A relation \\(R\\) on a set \\(X\\) is a subset \\(R\\subseteq X\\times X\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-5",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-6",
+      "label": "Definition — Let . A **partial order** on  is a",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: Let \\(X\\neq\\varnothing\\). A **partial order** on \\(X\\) is a relation \\(R\\subseteq X\\times X\\) satisfying \\[ \\begin{aligned} &\\text{Reflexivity: } &&\\forall x\\in X\\;(x,x)\\in R,\\\\[2pt] &\\text{Antisymmetry: } &&\\forall x,y\\in X\\;[(x,y)\\in R\\land(y,x)\\in R\\;\\Rightarrow\\;x=y],\\\\[2pt] &\\text{Transitivity: } &&\\forall x,y,z\\in X\\;[(x,y)\\in R\\land(y,z)\\in R\\;\\Rightarrow\\;(x,z)\\in R]. \\end{aligned} \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-6",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-7",
+      "label": "Definition — A relation  is an **equivalence rela",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: A relation \\(R\\subseteq X\\times X\\) is an **equivalence relation** when it is reflexive, symmetric, and transitive.",
+      "url": "Analysis/setTheory.html#setTheory-definition-7",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-section-2",
+      "label": "Natural Numbers",
+      "kind": "section",
+      "category": "Set Theory",
+      "description": "Natural Numbers",
+      "url": "Analysis/setTheory.html#setTheory-section-2",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-8",
+      "label": "\\[ \\begin{aligned} \\mathbb N_{0}&=\\varnothing,\\\\ \\mathbb N_{1}&=\\{\\v",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "\\[ \\begin{aligned} \\mathbb N_{0}&=\\varnothing,\\\\ \\mathbb N_{1}&=\\{\\varnothing\\},\\\\ \\mathbb N_{2}&=\\{\\varnothing,\\{\\varnothing\\}\\},\\\\ \\mathbb N_{3}&=\\{\\varnothing,\\{\\varnothing\\},\\{\\varnothing,\\{\\varnothing\\}\\},\\dots\\}, \\end{aligned} \\qquad \\mathbb N_{n+1}= \\mathbb N_{n}\\cup\\{\\mathbb N_{n}\\}. \\] The object \\(\\mathbb N=\\bigcup_{n\\in\\mathbb N} \\mathbb N_{n}\\) is the set of natural numbers.",
+      "url": "Analysis/setTheory.html#setTheory-definition-8",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-9",
+      "label": "Definition (Peano Axioms): Let  be a set with a disting",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Peano Axioms): Let \\(\\mathbb N\\) be a set with a distinguished element \\(0\\in\\mathbb N\\) and a function \\(s:\\mathbb N\\to\\mathbb N\\) (the **successor**). The triple \\((\\mathbb N,s,0)\\) satisfies the Peano axioms when \\[ \\begin{aligned} &(1)\\qquad &\\forall n\\in\\mathbb N\\;[\\,s(n)\\neq 0\\,];\\\\[2pt] &(2)\\qquad &\\forall m,n\\in\\mathbb N\\;[\\,s(m)=s(n)\\;\\Rightarrow\\;m=n\\,];\\\\[2pt] &(3)\\qquad &\\text{If }K\\subseteq\\mathbb N,\\;0\\in K\\text{ and }(\\",
+      "url": "Analysis/setTheory.html#setTheory-definition-9",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-10",
+      "label": "Method for Induction",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Method for Induction",
+      "url": "Analysis/setTheory.html#setTheory-proof-10",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-11",
+      "label": "Definition — A **binary operation** on a set  is a map \\(\\theta:X\\ti",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: A **binary operation** on a set \\(X\\) is a map \\(\\theta:X\\times X\\to X\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-11",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-section-3",
+      "label": "Integers \\mathbb Z",
+      "kind": "section",
+      "category": "Set Theory",
+      "description": "Integers \\mathbb Z",
+      "url": "Analysis/setTheory.html#setTheory-section-3",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-12",
+      "label": "Definition — Let  be the set of natural numbers. Define an e",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: Let \\(\\mathbb N\\) be the set of natural numbers. Define an equivalence relation \\(\\sim\\) on \\(\\mathbb N\\times\\mathbb N\\) by \\[ (a,b)\\sim(c,d)\\;\\Longleftrightarrow\\;a+d=b+c . \\] The **integers** are the equivalence classes: \\[ \\mathbb Z:= (\\mathbb N\\times\\mathbb N)/\\!\\sim . \\] The class of \\((a,b)\\) is denoted \\([a,b]\\) and is interpreted as the “difference’’ \\(a-b\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-12",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-13",
+      "label": "Well‑definedness of",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Well‑definedness of \\(\\sim\\)",
+      "url": "Analysis/setTheory.html#setTheory-proof-13",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-14",
+      "label": "Definition (Addition on ): For \\([a,b],[c,d]\\in\\mathbb",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Addition on \\(\\mathbb Z\\)): For \\([a,b],[c,d]\\in\\mathbb Z\\) set \\[ [a,b]\\;+\\;[c,d]\\;:=\\;[a+c,\\;b+d]. \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-14",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-15",
+      "label": "Addition is well‑defined",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Addition is well‑defined",
+      "url": "Analysis/setTheory.html#setTheory-proof-15",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-16",
+      "label": "Definition (Multiplication on ): For \\([a,b],[c,d]\\in\\m",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Multiplication on \\(\\mathbb Z\\)): For \\([a,b],[c,d]\\in\\mathbb Z\\) set \\[ [a,b]\\;\\cdot\\;[c,d]\\;:=\\;[ac+bd,\\;ad+bc]. \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-16",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-17",
+      "label": "Multiplication is well‑defined",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Multiplication is well‑defined",
+      "url": "Analysis/setTheory.html#setTheory-proof-17",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-18",
+      "label": "Definition (Order on ): For",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Order on \\(\\mathbb Z\\)): For \\([a,b],[c,d]\\in\\mathbb Z\\) write \\[ [a,b]\\;\\le\\;[c,d]\\quad\\Longleftrightarrow\\quad a+d\\le_{\\mathbb N} c+b, \\] where \\(\\le_{\\mathbb N}\\) is the usual order on natural numbers.",
+      "url": "Analysis/setTheory.html#setTheory-definition-18",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-19",
+      "label": "Order is well‑defined",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Order is well‑defined",
+      "url": "Analysis/setTheory.html#setTheory-proof-19",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-section-4",
+      "label": "Rational Numbers \\mathbb Q",
+      "kind": "section",
+      "category": "Set Theory",
+      "description": "Rational Numbers \\mathbb Q",
+      "url": "Analysis/setTheory.html#setTheory-section-4",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-20",
+      "label": "Definition — Let  be the set of integers. Define an equivale",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition: Let \\(\\mathbb Z\\) be the set of integers. Define an equivalence relation \\(\\approx\\) on \\(\\mathbb Z\\times(\\mathbb Z\\setminus\\{0\\})\\) by \\[ (p,q)\\approx(r,s)\\;\\Longleftrightarrow\\;ps=qr . \\] The **rationals** are the equivalence classes \\[ \\mathbb Q:=\\bigl(\\mathbb Z\\times(\\mathbb Z\\setminus\\{0\\})\\bigr)\\big/\\!\\approx . \\] The class of \\((p,q)\\) is denoted \\([p,q]\\) and is interpreted as the fraction \\(\\frac{p}{q}\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-20",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-21",
+      "label": "Well‑definedness of",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Well‑definedness of \\(\\approx\\)",
+      "url": "Analysis/setTheory.html#setTheory-proof-21",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-22",
+      "label": "Definition (Addition on ): For \\([p,q],[r,s]\\in\\mathbb",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Addition on \\(\\mathbb Q\\)): For \\([p,q],[r,s]\\in\\mathbb Q\\) set \\[ [p,q]\\;+\\;[r,s]\\;:=\\;[ps+rq,\\;qs]. \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-22",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-23",
+      "label": "Addition is well‑defined",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Addition is well‑defined",
+      "url": "Analysis/setTheory.html#setTheory-proof-23",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-24",
+      "label": "Definition (Multiplication on ): For \\([p,q],[r,s]\\in\\m",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Multiplication on \\(\\mathbb Q\\)): For \\([p,q],[r,s]\\in\\mathbb Q\\) set \\[ [p,q]\\;\\cdot\\;[r,s]\\;:=\\;[pr,\\;qs]. \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-24",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-25",
+      "label": "Multiplication is well‑defined",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Multiplication is well‑defined",
+      "url": "Analysis/setTheory.html#setTheory-proof-25",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-26",
+      "label": "Definition (Order on ): For",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Order on \\(\\mathbb Q\\)): For \\([p,q],[r,s]\\in\\mathbb Q\\) with \\(q>0,\\;s>0\\) define \\[ [p,q]\\;\\le\\;[r,s]\\quad\\Longleftrightarrow\\quad ps\\le qr, \\] where the inequality on the right‑hand side is the usual order on \\(\\mathbb Z\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-26",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-27",
+      "label": "Order is well‑defined",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Order is well‑defined",
+      "url": "Analysis/setTheory.html#setTheory-proof-27",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-section-5",
+      "label": "Cauchy Sequences and the Real Numbers \\mathbb R",
+      "kind": "section",
+      "category": "Set Theory",
+      "description": "Cauchy Sequences and the Real Numbers \\mathbb R",
+      "url": "Analysis/setTheory.html#setTheory-section-5",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-28",
+      "label": "Definition (Sequence of rationals): A **sequence** of rational numbe",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Sequence of rationals): A **sequence** of rational numbers is a function \\(\\alpha:\\mathbb N\\to\\mathbb Q\\). We write \\(\\alpha=(a_{n})_{n\\in\\mathbb N}\\) with \\(a_{n}=\\alpha(n)\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-28",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-29",
+      "label": "Definition (Absolute value on ): For a rational \\(q=\\fr",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Absolute value on \\(\\mathbb Q\\)): For a rational \\(q=\\frac{p}{r}\\) with \\(p\\in\\mathbb Z,\\;r\\in\\mathbb N\\setminus\\{0\\}\\) define \\[ |q|:=\\frac{|p|}{r}, \\] where \\(|p|\\) is the usual absolute value on integers.",
+      "url": "Analysis/setTheory.html#setTheory-definition-29",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-30",
+      "label": "Definition (Cauchy sequence): A sequence \\((a_{n})\\) of rationals is",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Cauchy sequence): A sequence \\((a_{n})\\) of rationals is **Cauchy** if \\[ \\forall\\varepsilon>0\\; \\exists N\\in\\mathbb N\\; \\forall m,n\\ge N\\; |a_{m}-a_{n}|<\\varepsilon . \\] Here \\(\\varepsilon\\) ranges over the positive rationals.",
+      "url": "Analysis/setTheory.html#setTheory-definition-30",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-31",
+      "label": "Definition (Null sequence): A Cauchy sequence \\((a_{n})\\) is a **nul",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Null sequence): A Cauchy sequence \\((a_{n})\\) is a **null sequence** (or **converges to \\(0\\)**) when \\[ \\forall\\varepsilon>0\\; \\exists N\\in\\mathbb N\\; \\forall n\\ge N\\; |a_{n}|<\\varepsilon . \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-31",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-32",
+      "label": "Definition (Equivalence of Cauchy sequences): For Cauchy sequences \\",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Equivalence of Cauchy sequences): For Cauchy sequences \\(\\alpha=(a_{n})\\) and \\(\\beta=(b_{n})\\) define \\[ \\alpha\\sim\\beta \\quad\\Longleftrightarrow\\quad (a_{n}-b_{n})_{n\\in\\mathbb N} \\text{ is a null sequence.} \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-32",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-33",
+      "label": "is an equivalence relation",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "\\(\\sim\\) is an equivalence relation",
+      "url": "Analysis/setTheory.html#setTheory-proof-33",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-34",
+      "label": "Definition (Real numbers): Let  be the set of all Cauc",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Real numbers): Let \\(\\mathcal C\\) be the set of all Cauchy sequences of rational numbers. The **real numbers** are the set of equivalence classes \\[ \\mathbb R:=\\mathcal C\\big/\\!\\sim . \\] An element of \\(\\mathbb R\\) is denoted by \\([\\alpha]\\) where \\(\\alpha\\) is a Cauchy sequence of rationals. We call \\([\\alpha]\\) the **real number represented by \\(\\alpha\\)**.",
+      "url": "Analysis/setTheory.html#setTheory-definition-34",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-35",
+      "label": "Definition (Operations on ): For \\([\\alpha],[\\beta]\\in\\",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Operations on \\(\\mathbb R\\)): For \\([\\alpha],[\\beta]\\in\\mathbb R\\) with \\(\\alpha=(a_{n})\\) and \\(\\beta=(b_{n})\\) define \\[ [\\alpha]\\,+\\,[\\beta]\\;:=\\;[\\, (a_{n}+b_{n})_{n\\in\\mathbb N} \\,], \\qquad [\\alpha]\\;\\cdot\\;[\\beta]\\;:=\\;[\\, (a_{n}b_{n})_{n\\in\\mathbb N} \\,]. \\]",
+      "url": "Analysis/setTheory.html#setTheory-definition-35",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-proof-36",
+      "label": "Well‑definedness of the operations",
+      "kind": "proof",
+      "category": "Set Theory",
+      "description": "Well‑definedness of the operations",
+      "url": "Analysis/setTheory.html#setTheory-proof-36",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-37",
+      "label": "Definition (Embedding of  into ): For a ra",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Embedding of \\(\\mathbb Q\\) into \\(\\mathbb R\\)): For a rational \\(q\\in\\mathbb Q\\) consider the constant sequence \\(\\mathbf{c}_{q}=(q,q,q,\\dots)\\). Its class \\([\\mathbf{c}_{q}]\\) is a real number. The map \\(q\\mapsto[\\mathbf{c}_{q}]\\) is an injective homomorphism, allowing us to identify \\(\\mathbb Q\\) with a subset of \\(\\mathbb R\\).",
+      "url": "Analysis/setTheory.html#setTheory-definition-37",
+      "provenance": "Original"
+    },
+    {
+      "id": "setTheory-definition-38",
+      "label": "Definition (Absolute value on ): For \\([\\alpha]\\in\\math",
+      "kind": "definition",
+      "category": "Set Theory",
+      "description": "Definition (Absolute value on \\(\\mathbb R\\)): For \\([\\alpha]\\in\\mathbb R\\) with \\(\\alpha=(a_{n})\\) define \\[ \\bigl|[\\alpha]\\bigr|:=\\bigl[\\,|a_{n}|\\,\\bigr] . \\] This is well‑defined because \\(|\\cdot|\\) on \\(\\mathbb Q\\) preserves null differences.",
+      "url": "Analysis/setTheory.html#setTheory-definition-38",
+      "provenance": "Original"
+    },
+    {
+      "id": "sequences-section-1",
+      "label": "Sequences",
+      "kind": "section",
+      "category": "Real Analysis",
+      "description": "Sequences",
+      "url": "Analysis/sequences.html#sequences-section-1",
+      "provenance": "Original"
+    },
+    {
+      "id": "sequences-definition-1",
+      "label": "Definition — A sequence  converges to",
+      "kind": "definition",
+      "category": "Real Analysis",
+      "description": "Definition: A sequence \\( \\{a_n\\} \\) converges to \\( L \\) if for every \\( \\epsilon > 0 \\), there exists \\( N \\in \\mathbb{N} \\) such that \\( |a_n - L| < \\epsilon \\) for all \\( n \\geq N \\).",
+      "url": "Analysis/sequences.html#sequences-definition-1",
+      "provenance": "Original"
+    },
+    {
+      "id": "sequences-definition-2",
+      "label": "Definition — A function  is continuous at a point",
+      "kind": "definition",
+      "category": "Real Analysis",
+      "description": "Definition: A function \\( f \\) is continuous at a point \\( c \\) if for every \\( \\epsilon > 0 \\), there exists \\( \\delta > 0 \\) such that if \\( |x - c| < \\delta \\), then \\( |f(x) - f(c)| < \\epsilon \\).",
+      "url": "Analysis/sequences.html#sequences-definition-2",
+      "provenance": "Original"
+    },
+    {
+      "id": "metric-spaces-section-1",
+      "label": "1. Metric spaces",
+      "kind": "section",
+      "category": "Metric Spaces",
+      "description": "1. Metric spaces",
+      "url": "Analysis/metric-spaces.html#metric-spaces-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-definition-1",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Metric Spaces",
+      "description": "Definition. A metric on a set \\(X\\) is a function \\(d:X\\times X\\to[0,\\infty)\\) such that for all \\(x,y,z\\in X\\), \\(d(x,y)=0\\) if and only if \\(x=y\\), \\(d(x,y)=d(y,x)\\), and \\(d(x,z)\\le d(x,y)+d(y,z)\\).",
+      "url": "Analysis/metric-spaces.html#metric-spaces-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-example-2",
+      "label": "Example",
+      "kind": "example",
+      "category": "Metric Spaces",
+      "description": "Example. On \\(\\mathbb R^n\\), the Euclidean metric is \\(d(x,y)=\\sqrt{\\sum_{i=1}^n(x_i-y_i)^2}\\). The discrete metric, defined by \\(d(x,y)=0\\) for \\(x=y\\) and \\(1\\) otherwise, is another metric on any set.",
+      "url": "Analysis/metric-spaces.html#metric-spaces-example-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-section-2",
+      "label": "2. Open sets",
+      "kind": "section",
+      "category": "Metric Spaces",
+      "description": "2. Open sets",
+      "url": "Analysis/metric-spaces.html#metric-spaces-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-section-3",
+      "label": "3. Sequences and completeness",
+      "kind": "section",
+      "category": "Metric Spaces",
+      "description": "3. Sequences and completeness",
+      "url": "Analysis/metric-spaces.html#metric-spaces-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-definition-3",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Metric Spaces",
+      "description": "Definition. A metric space is complete if every Cauchy sequence converges to a point of that space.",
+      "url": "Analysis/metric-spaces.html#metric-spaces-definition-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-example-4",
+      "label": "Contrast",
+      "kind": "example",
+      "category": "Metric Spaces",
+      "description": "Contrast. \\(\\mathbb R\\) with its usual distance is complete, while \\(\\mathbb Q\\) is not: rational approximations to \\(\\sqrt 2\\) form a Cauchy sequence without a rational limit.",
+      "url": "Analysis/metric-spaces.html#metric-spaces-example-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "metric-spaces-section-4",
+      "label": "4. Continuity",
+      "kind": "section",
+      "category": "Metric Spaces",
+      "description": "4. Continuity",
+      "url": "Analysis/metric-spaces.html#metric-spaces-section-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-section-1",
+      "label": "1. Groups",
+      "kind": "section",
+      "category": "Algebra",
+      "description": "1. Groups",
+      "url": "Analysis/group-theory.html#group-theory-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-definition-1",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Algebra",
+      "description": "Definition. A group is a set \\(G\\) with a binary operation \\(\\cdot\\) satisfying associativity, possessing an identity \\(e\\), and providing an inverse \\(g^{-1}\\) for every \\(g\\in G\\).",
+      "url": "Analysis/group-theory.html#group-theory-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-example-2",
+      "label": "Example",
+      "kind": "example",
+      "category": "Algebra",
+      "description": "Example. \\((\\mathbb Z,+)\\) is a group with identity \\(0\\); the inverse of \\(n\\) is \\(-n\\). The nonzero real numbers form a group under multiplication.",
+      "url": "Analysis/group-theory.html#group-theory-example-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-section-2",
+      "label": "2. Subgroups",
+      "kind": "section",
+      "category": "Algebra",
+      "description": "2. Subgroups",
+      "url": "Analysis/group-theory.html#group-theory-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-definition-3",
+      "label": "Subgroup test",
+      "kind": "definition",
+      "category": "Algebra",
+      "description": "Subgroup test. A nonempty subset \\(H\\) is a subgroup if \\(ab^{-1}\\in H\\) for all \\(a,b\\in H\\).",
+      "url": "Analysis/group-theory.html#group-theory-definition-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-section-3",
+      "label": "3. Homomorphisms",
+      "kind": "section",
+      "category": "Algebra",
+      "description": "3. Homomorphisms",
+      "url": "Analysis/group-theory.html#group-theory-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-section-4",
+      "label": "4. A useful theorem",
+      "kind": "section",
+      "category": "Algebra",
+      "description": "4. A useful theorem",
+      "url": "Analysis/group-theory.html#group-theory-section-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-definition-4",
+      "label": "First isomorphism theorem",
+      "kind": "definition",
+      "category": "Algebra",
+      "description": "First isomorphism theorem. Every homomorphism \\(\\varphi:G\\to K\\) induces an isomorphism \\(G/\\ker\\varphi\\cong\\operatorname{im}\\varphi\\).",
+      "url": "Analysis/group-theory.html#group-theory-definition-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "group-theory-example-5",
+      "label": "Example",
+      "kind": "example",
+      "category": "Algebra",
+      "description": "Example. The map \\(\\mathbb Z\\to\\mathbb Z/n\\mathbb Z\\) taking an integer to its residue class has kernel \\(n\\mathbb Z\\).",
+      "url": "Analysis/group-theory.html#group-theory-example-5",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "linear-algebra-section-1",
+      "label": "1. Invariant directions",
+      "kind": "section",
+      "category": "Linear Algebra",
+      "description": "1. Invariant directions",
+      "url": "Analysis/linear-algebra.html#linear-algebra-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "linear-algebra-definition-1",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Linear Algebra",
+      "description": "Definition. For a square matrix \\(A\\), a scalar \\(\\lambda\\) is an eigenvalue if there exists \\(v\\ne0\\) with \\(Av=\\lambda v\\).",
+      "url": "Analysis/linear-algebra.html#linear-algebra-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "linear-algebra-section-2",
+      "label": "2. Characteristic polynomial",
+      "kind": "section",
+      "category": "Linear Algebra",
+      "description": "2. Characteristic polynomial",
+      "url": "Analysis/linear-algebra.html#linear-algebra-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "linear-algebra-example-2",
+      "label": "Example",
+      "kind": "example",
+      "category": "Linear Algebra",
+      "description": "Example. For \\(A=\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}\\), the eigenvalues are \\(2\\) and \\(3\\), with respective eigenvectors \\((1,0)^T\\) and \\((0,1)^T\\).",
+      "url": "Analysis/linear-algebra.html#linear-algebra-example-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "linear-algebra-section-3",
+      "label": "3. Diagonalization",
+      "kind": "section",
+      "category": "Linear Algebra",
+      "description": "3. Diagonalization",
+      "url": "Analysis/linear-algebra.html#linear-algebra-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "linear-algebra-section-4",
+      "label": "4. Why this matters",
+      "kind": "section",
+      "category": "Linear Algebra",
+      "description": "4. Why this matters",
+      "url": "Analysis/linear-algebra.html#linear-algebra-section-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-section-1",
+      "label": "1. Topologies",
+      "kind": "section",
+      "category": "Topology",
+      "description": "1. Topologies",
+      "url": "Analysis/topology.html#topology-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-definition-1",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Topology",
+      "description": "Definition. A topology \\(\\tau\\) on \\(X\\) contains \\(\\varnothing\\) and \\(X\\), is closed under arbitrary unions, and is closed under finite intersections. The pair \\((X,\\tau)\\) is a topological space.",
+      "url": "Analysis/topology.html#topology-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-section-2",
+      "label": "2. Closed sets",
+      "kind": "section",
+      "category": "Topology",
+      "description": "2. Closed sets",
+      "url": "Analysis/topology.html#topology-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-example-2",
+      "label": "Example",
+      "kind": "example",
+      "category": "Topology",
+      "description": "Example. In the usual topology on \\(\\mathbb R\\), \\((0,1)\\) is open and \\([0,1]\\) is closed. The sets \\(\\varnothing\\) and \\(\\mathbb R\\) are both open and closed.",
+      "url": "Analysis/topology.html#topology-example-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-section-3",
+      "label": "3. Continuity",
+      "kind": "section",
+      "category": "Topology",
+      "description": "3. Continuity",
+      "url": "Analysis/topology.html#topology-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-section-4",
+      "label": "4. Compactness",
+      "kind": "section",
+      "category": "Topology",
+      "description": "4. Compactness",
+      "url": "Analysis/topology.html#topology-section-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "topology-definition-3",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Topology",
+      "description": "Definition. A space is compact if every open cover has a finite subcover.",
+      "url": "Analysis/topology.html#topology-definition-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-section-1",
+      "label": "1. Measurable sets",
+      "kind": "section",
+      "category": "Measure Theory",
+      "description": "1. Measurable sets",
+      "url": "Analysis/measure-theory.html#measure-theory-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-definition-1",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Measure Theory",
+      "description": "Definition. A collection \\(\\mathcal F\\subseteq\\mathcal P(X)\\) is a sigma-algebra if \\(X\\in\\mathcal F\\), complements of its members belong to \\(\\mathcal F\\), and countable unions of its members belong to \\(\\mathcal F\\).",
+      "url": "Analysis/measure-theory.html#measure-theory-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-section-2",
+      "label": "2. Measures",
+      "kind": "section",
+      "category": "Measure Theory",
+      "description": "2. Measures",
+      "url": "Analysis/measure-theory.html#measure-theory-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-definition-2",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Measure Theory",
+      "description": "Definition. A measure \\(\\mu:\\mathcal F\\to[0,\\infty]\\) satisfies \\(\\mu(\\varnothing)=0\\) and countable additivity on pairwise disjoint measurable sets.",
+      "url": "Analysis/measure-theory.html#measure-theory-definition-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-example-3",
+      "label": "Example",
+      "kind": "example",
+      "category": "Measure Theory",
+      "description": "Example. Lebesgue measure on \\(\\mathbb R\\) assigns an interval its usual length: \\(\\lambda([a,b])=b-a\\).",
+      "url": "Analysis/measure-theory.html#measure-theory-example-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-section-3",
+      "label": "3. Integration",
+      "kind": "section",
+      "category": "Measure Theory",
+      "description": "3. Integration",
+      "url": "Analysis/measure-theory.html#measure-theory-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-definition-4",
+      "label": "Monotone convergence theorem",
+      "kind": "definition",
+      "category": "Measure Theory",
+      "description": "Monotone convergence theorem. If \\(0\\le f_n\\uparrow f\\) pointwise and each \\(f_n\\) is measurable, then \\(\\int f_n\\,d\\mu\\uparrow\\int f\\,d\\mu\\).",
+      "url": "Analysis/measure-theory.html#measure-theory-definition-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "measure-theory-section-4",
+      "label": "4. The spaces Lᵖ",
+      "kind": "section",
+      "category": "Measure Theory",
+      "description": "4. The spaces Lᵖ",
+      "url": "Analysis/measure-theory.html#measure-theory-section-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "fourier-analysis-section-1",
+      "label": "1. Fourier transforms",
+      "kind": "section",
+      "category": "Fourier Analysis",
+      "description": "1. Fourier transforms",
+      "url": "Analysis/fourier-analysis.html#fourier-analysis-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "fourier-analysis-definition-1",
+      "label": "Definition",
+      "kind": "definition",
+      "category": "Fourier Analysis",
+      "description": "Definition. For \\(f\\in L^1(\\mathbb R)\\), one normalization of the Fourier transform is \\[\\widehat f(\\xi)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi i x\\xi}\\,dx.\\]",
+      "url": "Analysis/fourier-analysis.html#fourier-analysis-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "fourier-analysis-section-2",
+      "label": "2. Linearity and translation",
+      "kind": "section",
+      "category": "Fourier Analysis",
+      "description": "2. Linearity and translation",
+      "url": "Analysis/fourier-analysis.html#fourier-analysis-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "fourier-analysis-example-2",
+      "label": "Example",
+      "kind": "example",
+      "category": "Fourier Analysis",
+      "description": "Example. A Gaussian remains a Gaussian under this Fourier convention: for \\(f(x)=e^{-\\pi x^2}\\), \\(\\widehat f(\\xi)=e^{-\\pi\\xi^2}\\).",
+      "url": "Analysis/fourier-analysis.html#fourier-analysis-example-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "fourier-analysis-section-3",
+      "label": "3. Convolution",
+      "kind": "section",
+      "category": "Fourier Analysis",
+      "description": "3. Convolution",
+      "url": "Analysis/fourier-analysis.html#fourier-analysis-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "fourier-analysis-section-4",
+      "label": "4. Plancherel",
+      "kind": "section",
+      "category": "Fourier Analysis",
+      "description": "4. Plancherel",
+      "url": "Analysis/fourier-analysis.html#fourier-analysis-section-4",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "complex-analysis-section-1",
+      "label": "1. Holomorphic functions",
+      "kind": "section",
+      "category": "Complex Analysis",
+      "description": "1. Holomorphic functions",
+      "url": "Analysis/complex-analysis.html#complex-analysis-section-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "complex-analysis-section-2",
+      "label": "2. Cauchy's integral formula",
+      "kind": "section",
+      "category": "Complex Analysis",
+      "description": "2. Cauchy's integral formula",
+      "url": "Analysis/complex-analysis.html#complex-analysis-section-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "complex-analysis-definition-1",
+      "label": "Theorem",
+      "kind": "definition",
+      "category": "Complex Analysis",
+      "description": "Theorem. If \\(f\\) is holomorphic on an open neighborhood of a closed disk, and \\(\\gamma\\) positively traverses its boundary, then for any interior point \\(a\\), \\[f(a)=\\frac{1}{2\\pi i}\\oint_\\gamma\\frac{f(z)}{z-a}\\,dz.\\]",
+      "url": "Analysis/complex-analysis.html#complex-analysis-definition-1",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "complex-analysis-section-3",
+      "label": "3. Higher derivatives",
+      "kind": "section",
+      "category": "Complex Analysis",
+      "description": "3. Higher derivatives",
+      "url": "Analysis/complex-analysis.html#complex-analysis-section-3",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "complex-analysis-example-2",
+      "label": "Consequence",
+      "kind": "example",
+      "category": "Complex Analysis",
+      "description": "Consequence. A holomorphic function is infinitely complex differentiable and locally admits a convergent Taylor series.",
+      "url": "Analysis/complex-analysis.html#complex-analysis-example-2",
+      "provenance": "Introduction"
+    },
+    {
+      "id": "complex-analysis-section-4",
+      "label": "4. Zeros, poles, and meromorphic functions",
+      "kind": "section",
+      "category": "Complex Analysis",
+      "description": "4. Zeros, poles, and meromorphic functions",
+      "url": "Analysis/complex-analysis.html#complex-analysis-section-4",
+      "provenance": "Introduction"
+    }
+  ],
+  "edges": [
+    {
+      "source": "topic-setTheory",
+      "target": "setTheory-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-definition-2",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-proof-3",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-definition-4",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-definition-5",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-definition-6",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-1",
+      "target": "setTheory-definition-7",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-setTheory",
+      "target": "setTheory-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-2",
+      "target": "setTheory-definition-8",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-2",
+      "target": "setTheory-definition-9",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-2",
+      "target": "setTheory-proof-10",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-2",
+      "target": "setTheory-definition-11",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-setTheory",
+      "target": "setTheory-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-definition-12",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-proof-13",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-definition-14",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-proof-15",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-definition-16",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-proof-17",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-definition-18",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-3",
+      "target": "setTheory-proof-19",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-setTheory",
+      "target": "setTheory-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-definition-20",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-proof-21",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-definition-22",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-proof-23",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-definition-24",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-proof-25",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-definition-26",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-4",
+      "target": "setTheory-proof-27",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-setTheory",
+      "target": "setTheory-section-5",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-28",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-29",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-30",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-31",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-32",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-proof-33",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-34",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-35",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-proof-36",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-37",
+      "kind": "contains"
+    },
+    {
+      "source": "setTheory-section-5",
+      "target": "setTheory-definition-38",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-sequences",
+      "target": "sequences-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "sequences-section-1",
+      "target": "sequences-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "sequences-section-1",
+      "target": "sequences-definition-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-metric-spaces",
+      "target": "metric-spaces-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "metric-spaces-section-1",
+      "target": "metric-spaces-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "metric-spaces-section-1",
+      "target": "metric-spaces-example-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-metric-spaces",
+      "target": "metric-spaces-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-metric-spaces",
+      "target": "metric-spaces-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "metric-spaces-section-3",
+      "target": "metric-spaces-definition-3",
+      "kind": "contains"
+    },
+    {
+      "source": "metric-spaces-section-3",
+      "target": "metric-spaces-example-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-metric-spaces",
+      "target": "metric-spaces-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-group-theory",
+      "target": "group-theory-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "group-theory-section-1",
+      "target": "group-theory-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "group-theory-section-1",
+      "target": "group-theory-example-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-group-theory",
+      "target": "group-theory-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "group-theory-section-2",
+      "target": "group-theory-definition-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-group-theory",
+      "target": "group-theory-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-group-theory",
+      "target": "group-theory-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "group-theory-section-4",
+      "target": "group-theory-definition-4",
+      "kind": "contains"
+    },
+    {
+      "source": "group-theory-section-4",
+      "target": "group-theory-example-5",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-linear-algebra",
+      "target": "linear-algebra-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "linear-algebra-section-1",
+      "target": "linear-algebra-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-linear-algebra",
+      "target": "linear-algebra-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "linear-algebra-section-2",
+      "target": "linear-algebra-example-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-linear-algebra",
+      "target": "linear-algebra-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-linear-algebra",
+      "target": "linear-algebra-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-topology",
+      "target": "topology-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topology-section-1",
+      "target": "topology-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-topology",
+      "target": "topology-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topology-section-2",
+      "target": "topology-example-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-topology",
+      "target": "topology-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-topology",
+      "target": "topology-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topology-section-4",
+      "target": "topology-definition-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-measure-theory",
+      "target": "measure-theory-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "measure-theory-section-1",
+      "target": "measure-theory-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-measure-theory",
+      "target": "measure-theory-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "measure-theory-section-2",
+      "target": "measure-theory-definition-2",
+      "kind": "contains"
+    },
+    {
+      "source": "measure-theory-section-2",
+      "target": "measure-theory-example-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-measure-theory",
+      "target": "measure-theory-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "measure-theory-section-3",
+      "target": "measure-theory-definition-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-measure-theory",
+      "target": "measure-theory-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-fourier-analysis",
+      "target": "fourier-analysis-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "fourier-analysis-section-1",
+      "target": "fourier-analysis-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-fourier-analysis",
+      "target": "fourier-analysis-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "fourier-analysis-section-2",
+      "target": "fourier-analysis-example-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-fourier-analysis",
+      "target": "fourier-analysis-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-fourier-analysis",
+      "target": "fourier-analysis-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-complex-analysis",
+      "target": "complex-analysis-section-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-complex-analysis",
+      "target": "complex-analysis-section-2",
+      "kind": "contains"
+    },
+    {
+      "source": "complex-analysis-section-2",
+      "target": "complex-analysis-definition-1",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-complex-analysis",
+      "target": "complex-analysis-section-3",
+      "kind": "contains"
+    },
+    {
+      "source": "complex-analysis-section-3",
+      "target": "complex-analysis-example-2",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-complex-analysis",
+      "target": "complex-analysis-section-4",
+      "kind": "contains"
+    },
+    {
+      "source": "topic-setTheory",
+      "target": "topic-sequences",
+      "kind": "related",
+      "reason": "Number systems underlie real analysis"
+    },
+    {
+      "source": "topic-sequences",
+      "target": "topic-metric-spaces",
+      "kind": "related",
+      "reason": "Convergence generalizes to metric spaces"
+    },
+    {
+      "source": "topic-metric-spaces",
+      "target": "topic-topology",
+      "kind": "related",
+      "reason": "Metrics induce topologies"
+    },
+    {
+      "source": "topic-topology",
+      "target": "topic-measure-theory",
+      "kind": "related",
+      "reason": "Related constructions on sets"
+    },
+    {
+      "source": "topic-sequences",
+      "target": "topic-fourier-analysis",
+      "kind": "related",
+      "reason": "Convergence of sequences and functions"
+    },
+    {
+      "source": "topic-measure-theory",
+      "target": "topic-fourier-analysis",
+      "kind": "related",
+      "reason": "Integration underpins Fourier analysis"
+    },
+    {
+      "source": "topic-linear-algebra",
+      "target": "topic-fourier-analysis",
+      "kind": "related",
+      "reason": "Fourier methods use linear structure"
+    },
+    {
+      "source": "topic-group-theory",
+      "target": "topic-linear-algebra",
+      "kind": "related",
+      "reason": "Linear maps and symmetry"
+    },
+    {
+      "source": "topic-topology",
+      "target": "topic-complex-analysis",
+      "kind": "related",
+      "reason": "Open sets and continuity"
+    },
+    {
+      "source": "topic-metric-spaces",
+      "target": "topic-complex-analysis",
+      "kind": "related",
+      "reason": "Continuity on the complex plane"
+    },
+    {
+      "source": "topic-setTheory",
+      "target": "topic-group-theory",
+      "kind": "related",
+      "reason": "Sets and operations provide the foundation"
+    }
+  ],
+  "categoryColors": {
+    "Set Theory": "#60a5fa",
+    "Real Analysis": "#2dd4bf",
+    "Metric Spaces": "#38bdf8",
+    "Algebra": "#a5b4fc",
+    "Linear Algebra": "#fbbf70",
+    "Topology": "#e879f9",
+    "Measure Theory": "#fb7185",
+    "Fourier Analysis": "#4ade80",
+    "Complex Analysis": "#facc15"
+  },
+  "description": "Containment edges are derived from document structure. Cross-topic relationships are editorial conceptual connections, not asserted proof dependencies."
+}
