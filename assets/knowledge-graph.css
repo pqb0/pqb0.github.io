@@ -5,3 +5,24 @@
 .kg-node circle{transition:stroke .16s,stroke-width .16s}
 .kg-edge{stroke-opacity:.32}
 .kg-edge.related{stroke-opacity:.56}
+
+/* Mathematical statements, typeset in the selected-node inspector */
+.kg-details .kg-math-description{color:#d5e3f0;line-height:1.85;font-size:14px;margin:16px 0 22px;overflow-wrap:break-word;}
+.kg-math-description mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;padding:8px 0;}
+.kg-details{min-width:0;}
+.kg-details .kg-rel{overflow-wrap:anywhere;}
+/* Prominent primary action: open mathematical graph */
+.graph-invite{position:relative;padding:34px 38px;min-height:205px;overflow:hidden;border:1px solid #4b9cda;background:radial-gradient(ellipse at 85% 35%,rgba(46,144,215,.30),transparent 55%),linear-gradient(115deg,#143956,#0a1b2e 75%);box-shadow:0 12px 42px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.08);}
+.graph-invite::before{content:'◌';font:220px Georgia,serif;position:absolute;right:17%;top:-88px;color:rgba(112,184,250,.08);pointer-events:none;}
+.graph-invite .tag{color:#88d4ff;font-weight:750;letter-spacing:1.5px;}
+.graph-invite h2{font-size:clamp(28px,3.4vw,39px);letter-spacing:-.9px;margin:10px 0 12px;color:#f0faff;}
+.graph-invite p{max-width:500px;font-size:15px;line-height:1.6;color:#b7d2e8;}
+.graph-invite > div{position:relative;z-index:1;}
+.graph-link{position:relative;z-index:1;background:#91d1ff;color:#061625;border:1px solid #b3e0ff;font-size:13px;font-weight:800;letter-spacing:.6px;padding:18px 23px;border-radius:9px;box-shadow:0 6px 25px rgba(40,158,249,.23);transition:transform .2s,background .2s,box-shadow .2s;}
+.graph-link:hover{transform:translateY(-2px);background:#c2e9ff;color:#061625;box-shadow:0 10px 32px rgba(40,158,249,.38);text-decoration:none;}
+.graph-link:focus-visible{outline:3px solid white;outline-offset:4px;}
+@media(max-width:800px){.graph-invite{padding:27px 24px;min-height:0}.graph-link{width:100%;text-align:center;}}
+
+.kg-math-description{font-size:15px;line-height:1.85;overflow-wrap:anywhere;white-space:pre-line;color:#e7f1fb;margin:16px 0}
+.kg-math-description mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:8px 0}
+.kg-math-status{font-size:10px;letter-spacing:.06em;color:#88bad6;margin:8px 0 14px;text-transform:uppercase}

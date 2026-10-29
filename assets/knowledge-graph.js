@@ -15,7 +15,55 @@ const cats=Object.keys(data.categoryColors);for(const c of cats){const o=documen
 function svgPoint(e){const rect=svg.getBoundingClientRect();return {x:((e.clientX-rect.left)/rect.width*900-tx)/scale,y:((e.clientY-rect.top)/rect.height*610-ty)/scale};}
 function included(n){const q=search.value.toLowerCase().trim();return (!subject.value||n.category===subject.value)&&(!kind.value||n.kind===kind.value)&&(!q||(n.label+' '+n.description+' '+n.category).toLowerCase().includes(q));}
 function update(){const active=nodes.filter(included),activeIds=new Set(active.map(n=>n.id));for(const n of nodes){n.el.classList.toggle('hidden',!activeIds.has(n.id));n.el.classList.toggle('faded',!!selected&&n!==selected&&!edges.some(e=>(e.a===selected&&e.b===n)||(e.b===selected&&e.a===n)));n.el.classList.toggle('selected',n===selected);}for(const e of edges){e.el.classList.toggle('hidden',!activeIds.has(e.a.id)||!activeIds.has(e.b.id));e.el.classList.toggle('faded',!!selected&&e.a!==selected&&e.b!==selected);e.el.classList.toggle('selected',!!selected&&(e.a===selected||e.b===selected));}}
-function choose(n){selected=n;const connected=edges.filter(e=>e.a===n||e.b===n);details.replaceChildren();const category=document.createElement('div');category.className='kg-detail-meta';category.textContent=n.kind+' / '+n.category+' / '+n.provenance;const title=document.createElement('h2');title.textContent=n.label;const desc=document.createElement('p');desc.textContent=n.description;const link=document.createElement('a');link.href=n.url;link.textContent='READ IN ARTICLE ↗';details.append(category,title,desc,link);if(connected.length){const h=document.createElement('h3');h.textContent='Connections ('+connected.length+')';details.append(h);for(const e of connected.slice(0,14)){const other=e.a===n?e.b:e.a;const row=document.createElement('div');row.className='kg-rel';row.textContent=(e.kind==='contains'?'STRUCTURE · ':'RELATED · ')+other.label;row.title=e.reason||e.kind;details.append(row);}}update();}
+let mathRenderCounter=0;
+async function typesetDetails(generation){
+  const status=details.querySelector('.kg-math-status');
+  try{
+    // The MathJax bundle is loaded by graph.html; wait for it to be ready.
+    // If the CDN is blocked, leave the original (selectable) source text visible.
+    let engine=window.MathJax;
+    if(!engine||!engine.startup||!engine.typesetPromise)throw new Error('MathJax has not loaded. Check the network connection.');
+    await engine.startup.promise;
+    if(generation!==mathRenderCounter)return;
+    await engine.typesetPromise([details.querySelector('.kg-math-description')]);
+    if(generation===mathRenderCounter&&status)status.textContent='MATHEMATICS RENDERED';
+  }catch(error){
+    if(generation===mathRenderCounter&&status)status.textContent='Math rendering unavailable — showing source notation';
+    console.warn('Unable to typeset graph details:',error);
+  }
+}
+function appendFormattedStatement(target,source){
+  // Keep LaTeX exactly as recorded. Inline **emphasis** is enhanced safely
+  // without inserting arbitrary source HTML (no innerHTML).
+  const parts=source.split(/(\*\*[^*]+\*\*)/g);
+  for(const part of parts){
+    if(part.startsWith('**')&&part.endsWith('**')){const strong=document.createElement('strong');strong.textContent=part.slice(2,-2);target.append(strong);}
+    else target.append(document.createTextNode(part));
+  }
+}
+function choose(n){
+  selected=n;
+  const generation=++mathRenderCounter;
+  const connected=edges.filter(e=>e.a===n||e.b===n);
+  details.replaceChildren();
+  const category=document.createElement('div');category.className='kg-detail-meta';category.textContent=n.kind+' / '+n.category+' / '+n.provenance;
+  const title=document.createElement('h2');title.textContent=n.label;
+  const desc=document.createElement('div');desc.className='kg-math-description';appendFormattedStatement(desc,n.description);
+  const status=document.createElement('div');status.className='kg-math-status';status.textContent='RENDERING MATHEMATICS…';status.setAttribute('role','status');
+  const link=document.createElement('a');link.href=n.url;link.textContent='READ IN ARTICLE ↗';
+  details.append(category,title,desc,status,link);
+  if(connected.length){
+    const h=document.createElement('h3');h.textContent='Connections ('+connected.length+')';details.append(h);
+    for(const e of connected.slice(0,14)){
+      const other=e.a===n?e.b:e.a;
+      const row=document.createElement('div');row.className='kg-rel';
+      row.textContent=(e.kind==='contains'?'STRUCTURE · ':'RELATED · ')+other.label;
+      row.title=e.reason||e.kind;details.append(row);
+    }
+  }
+  update();
+  typesetDetails(generation);
+}
 for(const el of [search,subject,kind])el.addEventListener(el===search?'input':'change',()=>{selected=null;update();});
 reset.addEventListener('click',()=>{scale=1;tx=ty=0;search.value='';subject.value='';kind.value='';selected=null;update();draw();});
 let pan=null;svg.addEventListener('pointerdown',e=>{if(e.target===svg||e.target===viewport||e.target===eg){pan={x:e.clientX,y:e.clientY,tx,ty};svg.setPointerCapture(e.pointerId);}});svg.addEventListener('pointermove',e=>{if(pan){const rect=svg.getBoundingClientRect();tx=pan.tx+(e.clientX-pan.x)/rect.width*900;ty=pan.ty+(e.clientY-pan.y)/rect.height*610;draw();}});svg.addEventListener('pointerup',()=>{pan=null;});svg.addEventListener('wheel',e=>{e.preventDefault();const rect=svg.getBoundingClientRect();const px=(e.clientX-rect.left)/rect.width*900,py=(e.clientY-rect.top)/rect.height*610;const gx=(px-tx)/scale,gy=(py-ty)/scale;scale=Math.max(.55,Math.min(5,scale*(e.deltaY>0?.91:1.09)));tx=px-gx*scale;ty=py-gy*scale;draw();},{passive:false});
