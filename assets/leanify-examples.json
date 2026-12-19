@@ -1,0 +1,37 @@
+[
+  {
+    "id": "THM007",
+    "title": "Intersection distributes over union",
+    "spec": "For any type α and sets A, B and C of α, A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source": "import Mathlib.Data.Set.Basic\n\nnamespace Leanify.Generated\ntheorem thm007 (α : Type*) (A B C : Set α) :\n    A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) := by\n  exact Set.inter_union_distrib_left A B C\nend Leanify.Generated",
+    "note": "Exact formal theorem and proof from the published verified snapshot."
+  },
+  {
+    "id": "THM009",
+    "title": "Packing disjoint three-element subsets",
+    "spec": "For every natural number n, a pairwise disjoint family of three-element subsets of Fin (3n + 2) has at most n members.",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source": "import Mathlib.Data.Finset.Card\nimport Mathlib.Data.Finset.Disjoint\nimport Mathlib.Data.Fin.Basic\n\nnamespace Leanify.Generated\ntheorem thm009 (n : ℕ) (F : Finset (Finset (Fin (3 * n + 2))))\n    (hthree : ∀ A ∈ F, A.card = 3)\n    (hdisj : ∀ A ∈ F, ∀ B ∈ F, A ≠ B → Disjoint A B) :\n    F.card ≤ n := by\n  classical\n  have hUexists : ∀ G : Finset (Finset (Fin (3 * n + 2))),\n      (∀ A ∈ G, A.card = 3) →\n      (∀ A ∈ G, ∀ B ∈ G, A ≠ B → Disjoint A B) →\n      ∃ U : Finset (Fin (3 * n + 2)),\n        (∀ x, x ∈ U ↔ ∃ A ∈ G, x ∈ A) ∧ U.card = 3 * G.card := by\n    intro G\n    induction G using Finset.induction_on with\n    | empty =>\n        intro _ _\n        exact ⟨∅, by simp, by simp⟩\n    | insert A s hA ih =>\n        intro hthreeG hdisjG\n        obtain ⟨U, hUmem, hUcard⟩ := ih\n          (fun B hB => hthreeG B (Finset.mem_insert_of_mem hB))\n          (fun B hB C hC hBC =>\n            hdisjG B (Finset.mem_insert_of_mem hB) C (Finset.mem_insert_of_mem hC) hBC)\n        refine ⟨A ∪ U, ?_, ?_⟩\n        · intro x\n          rw [Finset.mem_union, hUmem x]\n          constructor\n          · rintro (hxA | ⟨B, hB, hxB⟩)\n            · exact ⟨A, Finset.mem_insert_self A s, hxA⟩\n            · exact ⟨B, Finset.mem_insert_of_mem hB, hxB⟩\n          · rintro ⟨B, hB, hxB⟩\n            rcases Finset.mem_insert.mp hB with rfl | hB\n            · exact Or.inl hxB\n            · exact Or.inr ⟨B, hB, hxB⟩\n        · have hdisjAU : Disjoint A U := by\n            rw [Finset.disjoint_left]\n            intro x hxA hxU\n            obtain ⟨B, hB, hxB⟩ := (hUmem x).mp hxU\n            have hAB : A ≠ B := by\n              intro h\n              exact hA (h.symm ▸ hB)\n            exact (Finset.disjoint_left.mp\n              (hdisjG A (Finset.mem_insert_self A s) B\n                (Finset.mem_insert_of_mem hB) hAB)) hxA hxB\n          rw [Finset.card_union_of_disjoint hdisjAU,\n            hthreeG A (Finset.mem_insert_self A s), hUcard,\n            Finset.card_insert_of_notMem hA]\n          omega\n  obtain ⟨U, hUmem, hUcard⟩ := hUexists F hthree hdisj\n  have hUle : U.card ≤ 3 * n + 2 := by\n    have hcard : (U.image Fin.val).card = U.card :=\n      Finset.card_image_of_injective U Fin.val_injective\n    have hsub : U.image Fin.val ⊆ Finset.range (3 * n + 2) := by\n      intro m hm\n      rcases Finset.mem_image.mp hm with ⟨x, hx, rfl⟩\n      exact Finset.mem_range.mpr x.isLt\n    have hle := Finset.card_le_card hsub\n    rwa [hcard, Finset.card_range] at hle\n  omega\nend Leanify.Generated",
+    "note": "Exact formal theorem and proof from the published verified snapshot."
+  },
+  {
+    "id": "THM010",
+    "title": "Differentiability implies continuity",
+    "spec": "Every differentiable function between normed spaces over a nontrivially normed field is continuous.",
+    "axioms": [
+      "Classical.choice",
+      "propext",
+      "Quot.sound"
+    ],
+    "source": "import Mathlib.Analysis.Calculus.FDeriv.Basic\n\nnamespace Leanify.Generated\ntheorem thm010 {𝕜 E F : Type*}\n    [NontriviallyNormedField 𝕜]\n    [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n    [NormedAddCommGroup F] [NormedSpace 𝕜 F]\n    (f : E → F) (hf : Differentiable 𝕜 f) :\n    Continuous f := by\n  exact hf.continuous\nend Leanify.Generated",
+    "note": "Exact formal theorem and proof from the published verified snapshot."
+  }
+]

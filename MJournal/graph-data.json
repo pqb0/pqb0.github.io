@@ -1495,15 +1495,15 @@
     }
   ],
   "categoryColors": {
-    "Set Theory": "#60a5fa",
-    "Real Analysis": "#2dd4bf",
-    "Metric Spaces": "#38bdf8",
-    "Algebra": "#a5b4fc",
-    "Linear Algebra": "#fbbf70",
-    "Topology": "#e879f9",
-    "Measure Theory": "#fb7185",
-    "Fourier Analysis": "#4ade80",
-    "Complex Analysis": "#facc15"
+    "Set Theory": "#4e748c",
+    "Real Analysis": "#7a998a",
+    "Metric Spaces": "#7893a8",
+    "Algebra": "#8c8a9e",
+    "Linear Algebra": "#a58c77",
+    "Topology": "#93869b",
+    "Measure Theory": "#ae8b90",
+    "Fourier Analysis": "#91a18e",
+    "Complex Analysis": "#b59f7f"
   },
   "description": "Containment edges are derived from document structure. Cross-topic relationships are editorial conceptual connections, not asserted proof dependencies."
 }
