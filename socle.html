@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="An introduction to Lie algebras, direct limits, socle filtrations, partitions, and the mathematics behind SocleCalculator.">
+  <title>Socle Filtrations | Pablo Santos Guerrero</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+<aside aria-label="Site navigation" class="site-sidebar"><div class="sidebar-inner">
+  <a class="site-mark" href="index.html"><span class="mark-icon">PS</span><span class="mark-name">Pablo Santos<br>Guerrero</span></a>
+  <div class="sidebar-divider"></div><div class="nav-caption">PORTFOLIO</div>
+  <nav aria-label="Main navigation" class="site-nav">
+    <a href="index.html"><span class="nav-num">01</span> Overview</a>
+    <a href="experience.html"><span class="nav-num">02</span> Experience</a>
+    <a href="papers.html"><span class="nav-num">03</span> Research</a>
+    <a class="active" href="proj.html#socle"><span class="nav-num">04</span> Projects</a>
+    <a href="MJournal/project1.html"><span class="nav-num">05</span> Mathematics</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="sidebar-label">CURRENTLY</div><p>Research assistant<br>Constructor University</p></div>
+</div></aside>
+<main class="page-main standard-page">
+  <div class="top-strip"><span>PORTFOLIO / MATHEMATICAL BACKGROUND</span><span>LIE ALGEBRAS · REPRESENTATIONS</span></div>
+  <header class="interior-intro">
+    <div class="eyebrow">A DEVELOPING MATHEMATICAL NOTE</div>
+    <h1>Socle filtrations<span class="heading-period">.</span></h1>
+    <p class="lead">Background to the SocleCalculator project: Lie algebras, the passage from finite rank to infinite rank, composition structure of modules, and partitions in multiplicity calculations.</p>
+    <p><a class="text-link" href="proj.html#socle">Back to the project overview ↗</a> &nbsp;·&nbsp; <a class="text-link" href="https://github.com/pqb0/SocleCalculator" rel="noopener noreferrer" target="_blank">Source and SageMath code ↗</a></p>
+  </header>
+  <div class="note-toc" aria-label="On this page"><a href="#lie-algebra">Lie algebras</a><a href="#direct-limit">Infinite rank</a><a href="#socle">Socle filtration</a><a href="#partitions">Partitions</a><a href="#calculator">Computational project</a></div>
+  <section class="content-section math-note" id="lie-algebra"><div class="section-kicker">01 / THE ALGEBRAIC SETTING</div><h2>Lie algebras and representations</h2>
+    <p>A <strong>Lie algebra</strong> over a field \(k\) is a vector space \(\mathfrak g\) with a bilinear bracket \([\cdot,\cdot]\colon\mathfrak g\times\mathfrak g\to\mathfrak g\) satisfying \([x,x]=0\) and the Jacobi identity</p>
+    <div class="math-display">\[ [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0. \]</div>
+    <p>For matrices, the commutator \([X,Y]=XY-YX\) supplies a Lie bracket. The trace-zero matrices form \(\mathfrak{sl}_n(k)\), a basic example. A <strong>representation</strong> is a Lie algebra homomorphism \(\rho\colon\mathfrak g\to\mathfrak{gl}(V)\), equivalently an action of \(\mathfrak g\) on a vector space \(V\) compatible with the bracket.</p>
+  </section>
+  <section class="content-section math-note" id="direct-limit"><div class="section-kicker">02 / FINITE TO INFINITE RANK</div><h2>How \(\mathfrak{sl}(\infty)\) arises</h2>
+    <p>Embed \(\mathfrak{sl}_n(k)\) into \(\mathfrak{sl}_{n+1}(k)\) by the upper-left block inclusion \(X\mapsto\begin{pmatrix}X&0\\0&0\end{pmatrix}\). These embeddings respect the Lie bracket, forming a directed system</p>
+    <div class="math-display">\[\mathfrak{sl}_1(k)\longrightarrow\mathfrak{sl}_2(k)\longrightarrow\mathfrak{sl}_3(k)\longrightarrow\cdots .\]</div>
+    <p>The <strong>direct limit</strong> \(\mathfrak{sl}(\infty)=\varinjlim_n\mathfrak{sl}_n(k)\) can be realized as the union of the finite stages inside the algebra of finitary infinite matrices. Every element belongs to some finite stage, and the bracket of two elements can be calculated in any sufficiently large common stage. This is the compatibility that makes the limit a well-defined Lie algebra.</p>
+    <p>The Lie algebra itself is <em>locally finite</em> in this sense; that does not mean every module over it is finite-dimensional or locally finite. The choice of module category remains essential to any statement about socle layers.</p>
+  </section>
+  <section class="content-section math-note" id="socle"><div class="section-kicker">03 / MODULE STRUCTURE</div><h2>Socle and socle filtration</h2>
+    <p>For a \(\mathfrak g\)-module \(M\), its <strong>socle</strong> \(\operatorname{soc}(M)\) is the sum of all simple submodules of \(M\). This is the largest semisimple submodule of \(M\), when semisimplicity is understood in the usual direct-sum sense.</p>
+    <p>The ascending socle filtration is defined recursively by \(\operatorname{soc}^0(M)=0\) and</p>
+    <div class="math-display">\[ \operatorname{soc}^{r+1}(M)/\operatorname{soc}^{r}(M) = \operatorname{soc}\bigl(M/\operatorname{soc}^{r}(M)\bigr). \]</div>
+    <p>Equivalently, \(\operatorname{soc}^{r+1}(M)\) is the inverse image of the socle of the quotient under \(M\twoheadrightarrow M/\operatorname{soc}^r(M)\). The successive semisimple quotients are called <strong>socle layers</strong>. Not every module has a finite socle filtration, and additional hypotheses are necessary for explicit decomposition formulas.</p>
+  </section>
+  <section class="content-section math-note" id="partitions"><div class="section-kicker">04 / COMBINATORIAL DATA</div><h2>Partitions and multiplicities</h2>
+    <p>Partitions are weakly decreasing finite sequences of nonnegative integers, such as \(\lambda=(4,3,2,1)\). Young diagrams encode their parts as rows of boxes. In tensor representation theory, partitions label many familiar families of representations. Littlewood–Richardson coefficients appear in the decomposition of tensor products and related constructions.</p>
+    <div class="young-diagram young-diagram-large" role="img" aria-label="Young diagram of partition (4,3,2,1)" style="margin:20px 0"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <p>The SocleCalculator repository investigates formulas involving generalized Littlewood–Richardson coefficients for particular module families. Its output is tied to those assumptions; the notebook calculations are not a universal algorithm for arbitrary Lie algebra modules.</p>
+  </section>
+  <section class="content-section math-note" id="calculator"><div class="section-kicker">05 / ONGOING WORK</div><h2>The computational study</h2>
+    <p>The project uses SageMath and symbolic computations to examine proposed multiplicities and organize evidence for mathematical statements about socle layers. The original source, examples, and further explanations are maintained in the repository.</p>
+    <p><a class="text-link" href="https://github.com/pqb0/SocleCalculator" rel="noopener noreferrer" target="_blank">Browse SocleCalculator on GitHub ↗</a> &nbsp;·&nbsp; <a class="text-link" href="proj.html#socle">Return to portfolio project ↗</a></p>
+  </section>
+</main>
+<footer class="site-footer"><span>© 2026 Pablo Santos Guerrero</span><span>Mathematics · Research · Computation</span></footer>
+</body>
+</html>
