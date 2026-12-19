@@ -1,32 +1,28 @@
-# pqb0.github.io — content-enriched redesign
+# Academic portfolio — pqb0.github.io
 
-Static HTML/CSS/JS. Launch with `python3 -m http.server 8000` from this folder. No build required.
+Personal website with professional appointments, research writing and public mathematics/software projects.
 
-## New content
-- Updated homepage biography from publicly visible LinkedIn posts/profile and the previously uploaded website.
-- Preserved original `MJournal/Analysis/setTheory.html` and `sequences.html` without rewriting their mathematical claims.
-- Added seven introductory articles, clearly labeled as editorially prepared content.
-- Searchable journal index with clear provenance groups.
-- Existing mathematical attractor controls, projects and paper links retained.
+## Content provenance
 
-## Before deployment
-Copy the original `papers/` PDF directory to this root. It was not part of the uploaded files. Verify the biography wording, mathematical exposition and existing notes before publishing. Existing source notes have not undergone mathematical peer review.
+- **Education, research appointments, internships, teaching, and academic service:** `Pablo_Santos_Guerrero_Math_PhD_CV.pdf` (current academic CV) and `CV.pdf` (professional CV). Descriptions are conservative summaries of the entries in these documents.
+- **Original writing and knowledge map:** existing `pqb0.github.io` website source (`papers/` and `MJournal/`). Original PDFs and mathematical article text are retained by the installer.
+- **Leanify:** https://github.com/pqb0/Leanify and its three published verified theorem snapshots. This site displays the historical proof record; it does not run Lean in the browser.
+- **SocleCalculator:** https://github.com/pqb0/SocleCalculator. The partition diagram on Projects is an explanatory illustration, not the live implementation of its numerical computations.
+- **Polymath Jr.**: https://github.com/pqb0/PolymathJr and the CV research section.
+- **Computational Modeling:** https://github.com/pqb0/ComputationalModeling and the PDFs already linked under Research.
 
-Public profile: https://www.linkedin.com/in/pablo-santos-guerrero-296a04311/
+## Pages
 
+- `index.html` — academic profile, professional experience and source-backed featured projects.
+- `experience.html` — research and professional internships, teaching and leadership, education.
+- `papers.html` — mathematics research and existing PDF documents.
+- `proj.html` — Leanify proof record viewer, SocleCalculator summary, existing interactive mathematical knowledge map, links to original repositories.
+- `MJournal/` — existing notes, labeled introductory articles, and mathematical knowledge graph; original article bodies remain unchanged.
 
-## Stable connected knowledge graph (update)
-The original single connected mathematical graph is restored. Layout coordinates in `MJournal/graph-layout.json` were computed offline using NetworkX spring layout (800 iterations, fixed random seed). This avoids the original continuous repulsion and rectangular boundary clipping. The browser only draws the stable layout; drag, zoom, pan, search and filtering remain available. The layout is self-contained and does not depend on an external CDN. To change nodes or edges in `MJournal/graph-data.json`, recompute `graph-layout.json` rather than relying on live browser physics.
+## Development
 
+```sh
+python3 -m http.server 8000
+```
 
-### Knowledge graph UI refinements
-- Node details render LaTeX through MathJax 3 (CDN access required).
-- The Knowledge Map entry banner on the Mathematics Journal has been visually emphasized.
-- Precomputed graph coordinates and graph data are unchanged.
-
-
-## Knowledge Map fixes
-- The journal page features a prominent blue Knowledge Map section.
-- The graph page uses MathJax to typeset node descriptions on selection, and displays a graceful source-text fallback when offline.
-- The connected graph uses the stable, precomputed positions from `MJournal/graph-layout.json`.
-- The Research page intentionally does not display a PDF-folder instruction. Keep the original PDF paths for deployment.
+The live knowledge map and Leanify proof selector are the two interactive project experiences. There is no backend.
